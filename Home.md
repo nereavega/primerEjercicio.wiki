@@ -1,4 +1,4 @@
-COMANDOS UTILIZADOS EN GIT
+INICIANDO GIT
 ============================
 Comandos utilizados en el primer trimestre
 _______________________________________
@@ -7,14 +7,14 @@ _______________________________________
 ______________________________
 
 Para crear un repositorio local, entramos en la carpeta en la que queramos gestionar versiones (repositorio), o creamos 
-una nueva, hacemos click derecho y seleccionamos _Git Bash Here_ para que nos abra la terminal de comandos:
+una nueva. Hacemos click derecho y seleccionamos _Git Bash Here_ para que nos abra la terminal de comandos:
 
 ![Crearcarpeta](https://github.com/nereavega/primerEjercicio/blob/master/imagenes/Captura01.PNG)
 
 
 LA TERMINAL
 __________
-Lo primero es siempre hacer *$git init*. Veremos que en la carpeta se ha generado una carpeta _.git_, y el terminal nos situará en la _rama master_. Más adelante, podremos crear nuevas ramas o branches ($git branch):
+Lo primero es siempre escribir *$git init*. Veremos que en la carpeta se ha generado una carpeta _.git_, y el terminal nos situará en la _rama master_. Más adelante, podremos crear nuevas ramas o branches ($git branch):
 
 ![GitInit00](https://github.com/nereavega/primerEjercicio/blob/master/imagenes/gitInit.PNG)
 ![gitInit](https://github.com/nereavega/primerEjercicio/blob/master/imagenes/gitInit2.PNG)
@@ -28,6 +28,8 @@ $git config --global --list
 
 ![gitConfig](https://github.com/nereavega/primerEjercicio/blob/master/imagenes/gitConfig.PNG)
 
-Para borrar todo
+Al hacer esto, nos mostrará si hay otros perfiles asociados a ese git. Si hubiese cosas que no nos interesa que haya y queremos borrarlo todo, podemos escribir: 
 git config --global --unset-all user.name
 git config --global --unset-all user.email
+
+Después introduciríamos el nombre de usuario y contraseña.
