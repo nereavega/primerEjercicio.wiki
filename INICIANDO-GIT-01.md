@@ -19,17 +19,26 @@ Lo primero es siempre escribir *$git init*. Veremos que en la carpeta se ha gene
 ![GitInit00](https://github.com/nereavega/primerEjercicio/blob/master/imagenes/gitInit.PNG)
 ![gitInit](https://github.com/nereavega/primerEjercicio/blob/master/imagenes/gitInit2.PNG)
 
+
 Después nos vamos a identificar con un nombre de usuario y contraseña. Esto es una buena costumbre sobre todo cuando vamos a trabajar en un repositorio servidor. Para ello escribimos en dos comandos:
-git config --global --add user.name "nombreUsuario"
-git config --global --add user.email "nuevo@correo.com 
+
+$git config --global --add user.name "nombreUsuario"
+
+$git config --global --add user.email "nuevo@correo.com 
+
 
 Podemos echar un vistazo a la configuración así:
+
 $git config --global --list
 
 ![gitConfig](https://github.com/nereavega/primerEjercicio/blob/master/imagenes/gitConfig.PNG)
 
+
 Al hacer esto, nos mostrará si hay otros perfiles asociados a ese git. Si hubiese cosas que no nos interesa que haya y queremos borrarlo todo, podemos escribir: 
-git config --global --unset-all user.name
-git config --global --unset-all user.email
+
+$git config --global --unset-all user.name
+
+$git config --global --unset-all user.email
+
 
 Después introduciríamos el nombre de usuario y contraseña.
